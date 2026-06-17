@@ -1,0 +1,44 @@
+div p:first-child{
+    background-color: blue;
+    color: red;
+    font-size: 20px;
+    text-align: center;
+    
+}
+div p{
+    background-color: green;
+    color: black;
+    margin:0px;
+    padding:0px;
+    font-size: 20px;
+    text-align: center;
+}
+h3{
+   text-align: center;
+   text-transform: capitalize;
+   font-weight:200px;
+   font-size: 15px;
+   margin: 10px;
+   padding: 10px;
+}
+pre{
+    margin: 15px;
+    text-align: center;
+}
+header h1{
+    text-align: center;
+    color: red;
+    margin: 25px;
+    padding: 25px;
+    
+}
+span p{
+    text-align: center;
+    background-color: yellow;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #1cfd36;
+}
